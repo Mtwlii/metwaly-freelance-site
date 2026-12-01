@@ -1,15 +1,15 @@
-# متولي.dev — Freelance portfolio (Sticker Studio)
+# Metwaly Mohamed | Freelance portfolio
 
-Arabic-first freelance portfolio for **Metwaly Mohamed**, a full-stack web developer based in Egypt. It is built to turn visitors into WhatsApp conversations: what I build, how I work, real case studies, and one clear contact button.
+My freelance portfolio. I am a full-stack web developer in Egypt. The site shows what I build, how I work and my projects, and has one WhatsApp button to contact me.
 
-Staging preview: https://metwaly-freelance.vercel.app (kept out of search engines on purpose while it is staging)
+Live preview: https://metwaly-freelance.vercel.app (hidden from search engines for now)
 
 ![Desktop](docs/desktop.png)
 
 <img src="docs/mobile.png" alt="Mobile view" width="280">
 
 ## What it is
-- One-page site with a "sticker studio" look: thick outlines, bright colours, rotated stickers.
+- One-page site with a sticker look: thick outlines, bright colours, tilted stickers.
 - Arabic (RTL) by default, English with one tap. The choice is saved in the visitor's browser. `?lang=en` forces English.
 - Sections: hero, services, case studies (EVO Café menu, Dr. Mostafa Matter Pharmacy, FreshCart, SocialHub, NGL API), how I work, skills, about, contact.
 - Pricing is "contact for a quote", not listed.
@@ -45,10 +45,10 @@ docs/          README screenshots
 ```
 
 ## Editing content
-All text lives in `app.js`, in one Arabic block and one English block. To link the two sites together, set `SITE.jobSiteUrl` at the top of `app.js` to the job portfolio URL and a cross-link card appears in the contact section.
+All text lives in `app.js`, in one Arabic block and one English block. The link to my job site is turned off. Setting `SITE.jobSiteUrl` at the top of `app.js` would turn it on.
 
 ## Privacy
-Only a transparent cutout avatar is used. No tracking, no cookies, no analytics, no secrets in this repo. The contact details in the page and in the CVs are the ones Metwaly publishes for work.
+Only a transparent cutout avatar is used. No tracking, no cookies, no analytics, no secrets in this repo. The contact details on the page and in the CVs are the ones I use for work.
 
 ## License
-All rights reserved. The code is public so you can read it and learn from it. Please do not republish the design, text, photos or CVs as your own. For any other use, contact metwlii.dev@gmail.com.
+All rights reserved. The code is public so you can read it and learn from it. Please do not republish the design, text, photos or CVs as your own. For anything else, write to metwlii.dev@gmail.com.
