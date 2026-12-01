@@ -117,6 +117,8 @@ if(!T[lang]) lang='ar';
 function apply(){
   const t=T[lang], ar=lang==='ar';
   document.querySelectorAll('.me').forEach(e=>e.textContent=ar?'متولي':'metwaly');
+  document.querySelectorAll('.mk').forEach(e=>e.textContent=ar?'م':'M');
+  { const L=ar?'م':'M'; const f=document.getElementById('fav'); if(f) f.href="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='6' y='6' width='88' height='88' rx='24' fill='#FFC83D' stroke='#14110F' stroke-width='8'/><text x='50' y='72' font-size='60' font-weight='900' text-anchor='middle' fill='#14110F' font-family='Arial,Tahoma,sans-serif'>${L}</text></svg>`); }
   document.documentElement.lang=lang; document.documentElement.dir=ar?'rtl':'ltr';
   document.title=t.title;
   $('meta[name=description]').setAttribute('content',t.desc);
