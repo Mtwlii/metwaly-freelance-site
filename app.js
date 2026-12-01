@@ -116,6 +116,7 @@ if(!T[lang]) lang='ar';
 
 function apply(){
   const t=T[lang], ar=lang==='ar';
+  document.querySelectorAll('.me').forEach(e=>e.textContent=ar?'متولي':'metwaly');
   document.documentElement.lang=lang; document.documentElement.dir=ar?'rtl':'ltr';
   document.title=t.title;
   $('meta[name=description]').setAttribute('content',t.desc);
