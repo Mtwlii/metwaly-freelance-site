@@ -117,6 +117,8 @@ h2 u{text-decoration-color:var(--accent);text-decoration-thickness:7px;text-unde
 .step .n{font-family:'JetBrains Mono';font-weight:700;font-size:14px;background:var(--accent);color:#fff;border:2px solid var(--ink);border-radius:99px;padding:3px 13px}
 .step h3{font-size:22px;margin:12px 0 6px;font-weight:900}
 .step p{color:var(--muted);font-size:16px}
+.sup-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
+.sup-grid .step h3{margin-top:0}
 .pbar{height:10px;border:var(--bd);border-radius:99px;background:var(--card);margin-top:34px;overflow:hidden}
 .pbar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--accent),var(--accent) 12px,var(--sun) 12px,var(--sun) 24px);transition:width .3s linear}
 
@@ -174,7 +176,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
   .links.open{display:flex;position:absolute;top:100%;inset-inline:0;background:var(--paper);border-bottom:var(--bd);flex-direction:column;padding:18px 32px;gap:14px}
   .burger{display:block}
   .svc-grid{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
+  .steps,.sup-grid{grid-template-columns:1fr}
   .wrap{padding:0 20px}
   section{padding:60px 0}
   .s2{inset-inline-start:-2%}
