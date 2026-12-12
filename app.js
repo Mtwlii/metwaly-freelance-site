@@ -8,6 +8,10 @@ const CONTACT = {
 };
 
 const PROJECTS = [
+  { id:"kebda", img:"", live:"https://one-kebda-next.vercel.app", code:"https://github.com/Mtwlii/one-kebda-next",
+    stack:["Next.js 16","TypeScript","RTL / Arabic","Vercel"],
+    ar:{"name":"واحد كبدة","kind":"موقع طلبات لمطعم حقيقي","problem":"احتاج مطعم فول وكبدة في ميت غمر إلى موقع يقدر الزبون يطلب منه من الموبايل، من غير مكالمة ولا تسجيل.","built":"أعدت بناء الموقع على Next.js بالعربية من اليمين إلى اليسار: منيو مكتوب بـ TypeScript، وسلة تفصل كل ساندوتش بعيشه في سطر لوحده، وبيانات زبون متحقق منها، وفي الآخر الطلب بيتحول لرسالة واتساب منسقة للمطعم.","result":"النسخة دي عرض للكود وما بتبعتش طلبات حقيقية، والموقع اللي المطعم بيستخدمه فعلًا هو نسخة HTML وCSS وJavaScript."},
+    en:{"name":"ONE KEBDA","kind":"Ordering site · real restaurant","problem":"A foul and liver restaurant in Mit Ghamr needed a site where customers could order from their phone, with no call and no sign-up.","built":"Rebuilt on Next.js in Arabic RTL: a typed menu, a cart that keeps each sandwich with its own bread on its own line, validated customer details, and an order that turns into a formatted WhatsApp message for the restaurant.","result":"This build is a code demo and places no real orders; the site the restaurant actually uses is the HTML/CSS/JS version."} },
   { id:"evo", img:"img/evo.webp", live:"https://evo-caffe-menu.vercel.app", code:"https://github.com/Mtwlii/EVO-Caffe-Menu",
     stack:["JavaScript","RTL / Arabic","Bilingual","Vercel"],
     ar:{"name":"قائمة EVO Café","kind":"موقع لكافيه حقيقي","problem":"احتاج كافيه في ميت غمر إلى قائمة طعام تفتح بسرعة من رمز QR، بالعربية والإنجليزية، وتعمل جيدًا على الهاتف.","built":"قائمة طعام إلكترونية بلغتين، تظهر فيها العربية بشكل صحيح من اليمين إلى اليسار، وتفتح بسرعة على الهاتف.","result":"تعمل حاليًا، ويستخدمها زبائن الكافيه."},
