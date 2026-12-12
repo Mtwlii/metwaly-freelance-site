@@ -11,7 +11,7 @@ Live preview: https://metwaly-freelance.vercel.app (hidden from search engines f
 ## What it is
 - One-page site with a sticker look: thick outlines, bright colours, tilted stickers.
 - Arabic (RTL) by default, English with one tap. The choice is saved in the visitor's browser. `?lang=en` forces English.
-- Sections: hero, services, case studies (EVO Café menu, Dr. Mostafa Matter Pharmacy, FreshCart, SocialHub, NGL API), how I work, skills, about, contact.
+- Sections: hero, services, case studies (ONE KEBDA, EVO Café menu, Dr. Mostafa Matter Pharmacy, FreshCart, SocialHub, NGL API), how I work, skills, about, contact.
 - Pricing is "contact for a quote", not listed.
 - Downloadable freelance CVs in Arabic and English (`cv/`).
 - Respects `prefers-reduced-motion`.
